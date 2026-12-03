@@ -23,5 +23,5 @@ node main.ts
 
 ## Verification
 
-- Line length: 165 characters (gate: 1–280), one line, no trailing whitespace.
+- Line length: 165 characters (gate: 1–280), one line, no leading/trailing whitespace, no control characters.
 - Local run writes `entry.txt` and re-reads it; a mismatch throws instead of passing silently.
